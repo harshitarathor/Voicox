@@ -20,7 +20,7 @@ Voicox : Chawal mein 17 unit kam hai. Sabse pehla sanket: 1 din Chawal ki bikri 
          kijiye. Yeh sirf sanket hain, nishkarsh nahi. Pehle records aur stock dobara check kijiye.
 ```
 
-- Demo video: [Watch on YouTube](https://youtu.be/lSI4mE_Ag9o)
+- Demo video: [Watch on YouTube](https://youtu.be/SCG0MRinpaw)
 
 ## The problem
 
