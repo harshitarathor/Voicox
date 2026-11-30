@@ -100,4 +100,4 @@ def test_ordinary_questions_are_not_refused(q):
                                        ("Tel kam nikla", "Tel"), ("चावल कहाँ गया", "Chawal")])
 def test_where_did_my_stock_go_is_a_why_question(q, product):
     r = extract(q)
-    assert r is not None and r.intent == "explain_gap" and r.product == product  
+    assert r is not None and r.intent == "explain_gap" and r.product == product    
