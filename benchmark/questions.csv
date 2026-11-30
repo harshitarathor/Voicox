@@ -29,3 +29,4 @@ n03,noisy,Low stock wale items dikhao,,yes,low:all
 n04,noisy,Is hafte ki bikri pichle hafte se kitni badli,,yes,compare:revenue:this_week:last_week
 n05,noisy,Cheeni ka stock kitna hai,,no,stock:Cheeni
 n06,noisy,Pichle hafte ki total bikri batao,,no,total:revenue:last_week
+
