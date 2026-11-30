@@ -122,10 +122,22 @@ If no credentials are set, the microphone button is hidden and typed questions s
 
 **Or run with Docker:**
 
+You need [Docker](https://docs.docker.com/get-docker/) installed (Docker Desktop on Windows/Mac).
+
 ```bash
-cp .env.example .env
+cp .env.example .env             # Windows: copy .env.example .env
 docker compose up --build
 ```
+
+Then open `http://localhost:8000` in your browser. The API docs are at `http://localhost:8000/docs`.
+
+To stop the app, press `Ctrl+C`, then run:
+
+```bash
+docker compose down
+```
+
+Gnani credentials in `.env` are optional. Without them, typed questions still work.
 
 
 ## Try the API
@@ -175,6 +187,9 @@ Voicox/
 │   ├── results.json
 │   ├── results.md          Per-question results
 │   └── transcripts.json
+├── Dockerfile
+├── docker-compose.yml
+├── .dockerignore
 ├── tests/                  pytest suite
 ├── PITCH.md                One-page solution pitch
 ├── smoke_test_gnani.py     Checks your Gnani credentials
