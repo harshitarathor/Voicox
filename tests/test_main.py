@@ -186,4 +186,4 @@ def test_parallel_requests_all_succeed(client):
                  "Kahan stock mismatch hai?", "Pichle mahine sabse zyada kya bika?"] * 5
     with ThreadPoolExecutor(8) as pool:
         replies = list(pool.map(lambda t: ask(client, text=t).json(), questions))
-    assert all(r["status"] == "ok" for r in replies)
+    assert all(r["status"] == "ok" for r in replies) 
