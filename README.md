@@ -10,9 +10,6 @@ Ask a question about your shop in Hindi, Hinglish or English. Voicox works out t
 ![Tests](https://img.shields.io/badge/tests-309%20passing-brightgreen)
 ![Benchmark](https://img.shields.io/badge/benchmark-28%2F30%20(93%25)-blue)
 
-Built for the Gnani AI Great Indian AI Internship Challenge.
-
-**One-page pitch:** [PITCH.md](PITCH.md)
 
 ## Demo
 
@@ -122,6 +119,14 @@ python smoke_test_gnani.py
 If no credentials are set, the microphone button is hidden and typed questions still work.
 
 > Never commit your `.env` file. It contains your API keys.
+
+**Or run with Docker:**
+
+```bash
+cp .env.example .env
+docker compose up --build
+```
+
 
 ## Try the API
 
