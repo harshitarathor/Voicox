@@ -127,4 +127,4 @@ def test_real_data_chawal_cause_is_the_missing_sales_day():
         c.execute(f"CREATE VIEW {t} AS SELECT * FROM read_csv_auto('{(DATA_DIR / (t + '.csv')).as_posix()}')")
     r = insights.explain_gap(c, "Chawal")
     assert r["gap"] < 0
-    assert r["causes"][0]["rule"] == "no_sales_day"
+    assert r["causes"][0]["rule"] == "no_sales_day" 
