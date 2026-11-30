@@ -80,4 +80,4 @@ def test_low_confidence_asks_to_confirm():
 
 
 def test_high_confidence_runs_directly():
-    assert validate({"intent": "total", "confidence": 0.95}).status == "ok"
+    assert validate({"intent": "total", "confidence": 0.95}).status == "ok" 
