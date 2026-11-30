@@ -64,4 +64,4 @@ def test_explain_without_product_is_not_run_blindly():
 @pytest.mark.parametrize("text", [c[0] for c in CASES])
 def test_every_extraction_passes_the_validator(text):
     v = validate(keyword_extract(text))
-    assert v.status in ("ok", "confirm")
+    assert v.status in ("ok", "confirm") 
