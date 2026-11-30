@@ -193,4 +193,4 @@ def test_same_new_answer_from_many_threads_is_paid_once(fake_gnani):
         th.start()
     for th in threads:
         th.join()
-    assert out == [WAV] * 8 and len(fake_gnani.calls) == 1
+    assert out == [WAV] * 8 and len(fake_gnani.calls) == 1 
