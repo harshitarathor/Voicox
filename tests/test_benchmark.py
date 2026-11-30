@@ -58,4 +58,4 @@ def test_the_checker_catches_a_wrong_answer():
 
 def test_speech_similarity_uses_the_roman_wording():
     assert rb.similarity("chawal mein gap kyun hai", "चावल में गैप क्यों है", "chawal mein gap kyun hai") > 0.95
-    assert rb.similarity("xyz abc", "Why is rice short", "") < 0.5
+    assert rb.similarity("xyz abc", "Why is rice short", "") < 0.5 
