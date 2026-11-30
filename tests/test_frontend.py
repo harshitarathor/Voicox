@@ -38,4 +38,4 @@ def test_every_page_has_its_own_file_and_registers_itself(client):
     for name in ("ask", "sales", "stock", "detective", "data", "quality"):
         r = client.get(f"/static/js/pages/{name}.js")
         assert r.status_code == 200, name
-        assert f"P.{name} = " in r.text
+        assert f"P.{name} = " in r.text 
