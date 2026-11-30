@@ -31,3 +31,4 @@ def test_english_sell_is_understood():
     q = extract("How much rice did we sell last week")
     assert q.intent == "total" and q.product == "Chawal" and q.period == "last_week"
     assert q.metric == "quantity"
+ 
