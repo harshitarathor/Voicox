@@ -159,4 +159,4 @@ def test_stock_gaps_finds_the_planted_gap(con):
 def test_stock_gaps_can_return_all_products(con):
     df = engine.stock_gaps(con, only_gaps=False)
     assert set(df["product"]) == {P1, P2}
-    assert int(df[df["product"] == P2]["gap"].iloc[0]) == 0
+    assert int(df[df["product"] == P2]["gap"].iloc[0]) == 0 
