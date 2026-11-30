@@ -52,4 +52,4 @@ def test_planted_gaps_exist_in_data():
     assert gaps["Doodh"] == -15
 
     # Verify missing Chawal sales record creates a negative gap
-    assert gaps["Chawal"] < 0
+    assert gaps["Chawal"] < 0 
