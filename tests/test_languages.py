@@ -146,4 +146,4 @@ def test_the_speaker_gets_the_right_language(monkeypatch):
 
 def test_every_sentence_exists_in_all_three_languages():
     for key, by_lang in phrases.S.items():
-        assert set(by_lang) == set(phrases.LANGS), key
+        assert set(by_lang) == set(phrases.LANGS), key 
