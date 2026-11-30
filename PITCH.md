@@ -1,7 +1,6 @@
 # Voicox: Solution Pitch
 
 **Ask. Hear. Know.** A voice assistant for kirana shops.
-Harshita Rathor | Gnani AI Great Indian AI Internship Challenge
 
 ## Problem
 
