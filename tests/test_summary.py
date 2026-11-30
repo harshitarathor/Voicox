@@ -92,3 +92,4 @@ def test_stock_overview_lists_every_product_and_agrees_with_the_summary(client):
     low = sorted(i["product"] for i in items if i["status"] == "low")
     assert low == ["Daal", "Sabun"]
     assert not [i for i in items if i["status"] == "out"]
+ 
