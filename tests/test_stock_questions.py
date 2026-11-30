@@ -34,4 +34,4 @@ def test_a_healthy_item_gets_its_numbers(client):
 
 def test_selling_questions_are_not_taken_for_stock(client):
     spoken = client.post("/ask", json={"text": "Chawal ki bikri pichle mahine kitni thi"}).json()["result"]["spoken"]
-    assert "bikri" in spoken
+    assert "bikri" in spoken 
