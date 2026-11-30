@@ -34,4 +34,4 @@ def test_thirty_days_runs_without_asking():
 
 
 def test_unrelated_word_before_mahine_is_not_changed():
-    assert extract("kitne mahine ka sales").period == "last_30_days"
+    assert extract("kitne mahine ka sales").period == "last_30_days" 
