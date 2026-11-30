@@ -175,4 +175,4 @@ def test_missing_data_file_gives_clear_error(monkeypatch, tmp_path):
     monkeypatch.setattr("backend.pipeline.DATA_DIR", tmp_path)
     with pytest.raises(FileNotFoundError, match="generate_data"):
         load_all()
-        
+         
